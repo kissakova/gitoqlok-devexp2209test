@@ -1,0 +1,31 @@
+{
+  "qProperty": {
+    "qInfo": {
+      "qId": "RfWfgDV",
+      "qType": "sheet"
+    },
+    "qMetaDef": {
+      "title": "dev",
+      "description": ""
+    },
+    "creationDate": "2025-09-22T14:54:10.112Z",
+    "rank": 0,
+    "thumbnail": {
+      "qStaticContentUrlDef": {}
+    },
+    "columns": 24,
+    "rows": 12,
+    "cells": [],
+    "customRowBase": 12,
+    "gridResolution": "small",
+    "layoutOptions": {
+      "mobileLayout": "LIST"
+    },
+    "qChildListDef": {
+      "qData": {
+        "title": "/title"
+      }
+    }
+  },
+  "qChildren": []
+}
