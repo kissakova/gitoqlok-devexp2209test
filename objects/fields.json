@@ -1,0 +1,19 @@
+[
+  {
+    "qName": "product",
+    "qTags": [],
+    "qSrcTables": [
+      "Table"
+    ]
+  },
+  {
+    "qName": "sum",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "Table"
+    ]
+  }
+]

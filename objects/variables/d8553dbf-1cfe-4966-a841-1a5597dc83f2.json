@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "d8553dbf-1cfe-4966-a841-1a5597dc83f2",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "currentName",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "Table",
+  "qIsScriptCreated": true
+}

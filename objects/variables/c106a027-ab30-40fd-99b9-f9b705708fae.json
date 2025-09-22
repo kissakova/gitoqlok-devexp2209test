@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "c106a027-ab30-40fd-99b9-f9b705708fae",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "matches",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "0",
+  "qIsScriptCreated": true
+}

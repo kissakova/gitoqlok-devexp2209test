@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "eb4dceed-df0b-4b8d-b5b8-127ca8dfdd3f",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "index",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "0",
+  "qIsScriptCreated": true
+}

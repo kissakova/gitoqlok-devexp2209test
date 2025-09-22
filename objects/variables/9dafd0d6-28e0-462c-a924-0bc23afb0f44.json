@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "9dafd0d6-28e0-462c-a924-0bc23afb0f44",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "name",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "Table",
+  "qIsScriptCreated": true
+}
